@@ -696,6 +696,12 @@
     "first": "2026-11-10",
     "first_any": "2026-11-10",
     "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-11-29",
+    "basis": "2026-11-10",
+    "first": "2026-11-10",
+    "first_any": "2026-11-10"
    }
   },
   "aixor.org": {
@@ -1226,6 +1232,12 @@
     "first": "2026-06-12",
     "first_any": "2026-06-12",
     "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-11-29",
+    "basis": "2026-05-27",
+    "first": null,
+    "first_any": null
    }
   },
   "beankeji.com": {
@@ -1609,8 +1621,8 @@
   "chaiai.cc": {
    "first_seen": "2026-10-01",
    "wayback": {
-    "checked": "2026-10-01",
-    "error": "HTTP 503"
+    "checked": "2026-11-29",
+    "error": "<urlopen error [Errno 111] Connection refused>"
    },
    "rdap": {
     "checked": "2026-10-01",
@@ -2325,6 +2337,12 @@
     "first": "2026-06-15",
     "first_any": "2026-06-15",
     "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-11-29",
+    "basis": "2026-05-06",
+    "first": null,
+    "first_any": null
    }
   },
   "diegeai.com": {
@@ -2847,6 +2865,12 @@
     "first": "2026-09-20",
     "first_any": "2026-09-20",
     "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-11-29",
+    "basis": "2026-05-21",
+    "first": null,
+    "first_any": null
    }
   },
   "gpt.ge": {
@@ -3044,10 +3068,12 @@
    "helpaio_listed": "2026-01-29",
    "veridrop_report": "2026-06-09",
    "rdap": {
-    "checked": "2026-10-01",
+    "checked": "2026-11-29",
     "registered": "2025-12-29",
     "expires": "2026-12-29",
-    "status": []
+    "status": [
+     "active"
+    ]
    },
    "wayback": {
     "checked": "2026-10-10",
@@ -3100,6 +3126,12 @@
     "first": "2026-06-28",
     "first_any": "2026-06-28",
     "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-11-29",
+    "basis": "2026-04-19",
+    "first": "2026-08-05",
+    "first_any": "2024-12-01"
    }
   },
   "hyperapi.cc": {
@@ -3303,8 +3335,10 @@
     "source": "ctlogs.dev"
    },
    "wayback": {
-    "checked": "2026-11-28",
-    "error": "<urlopen error [Errno 111] Connection refused>"
+    "checked": "2026-11-29",
+    "basis": "2026-07-31",
+    "first": null,
+    "first_any": "2002-05-26"
    }
   },
   "kfcv50.link": {
@@ -3383,6 +3417,12 @@
     "first": "2026-08-03",
     "first_any": "2026-08-03",
     "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-11-29",
+    "basis": "2026-08-03",
+    "first": "2026-10-14",
+    "first_any": "2026-10-14"
    }
   },
   "kuaipao.pro": {
@@ -4819,6 +4859,12 @@
     "first": "2026-10-26",
     "first_any": "2026-10-26",
     "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-11-29",
+    "basis": "2026-10-26",
+    "first": null,
+    "first_any": null
    }
   },
   "oranexa.top": {
@@ -4837,6 +4883,10 @@
     "first": "2026-09-03",
     "first_any": "2026-09-03",
     "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-11-29",
+    "error": "<urlopen error [Errno 111] Connection refused>"
    }
   },
   "orbiorbi.com": {
@@ -5846,6 +5896,12 @@
     "first": "2026-10-02",
     "first_any": "2026-10-02",
     "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-11-29",
+    "basis": "2026-10-02",
+    "first": "2026-10-02",
+    "first_any": "2026-10-02"
    }
   },
   "tian-shu.org": {
@@ -5864,6 +5920,12 @@
     "first": "2026-06-17",
     "first_any": "2026-06-17",
     "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-11-29",
+    "basis": "2026-06-17",
+    "first": "2026-10-11",
+    "first_any": "2026-10-11"
    }
   },
   "timicc.com": {
@@ -6485,6 +6547,12 @@
     "first": "2026-06-18",
     "first_any": "2026-06-18",
     "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-11-29",
+    "basis": "2026-06-18",
+    "first": null,
+    "first_any": null
    }
   },
   "xiamiapi.xyz": {
@@ -6549,6 +6617,12 @@
     "first": "2026-05-28",
     "first_any": "2026-05-28",
     "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-11-29",
+    "basis": "2026-05-28",
+    "first": null,
+    "first_any": null
    }
   },
   "xiaoma.best": {
@@ -6614,6 +6688,12 @@
     "first": "2026-08-01",
     "first_any": "2026-08-01",
     "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-11-29",
+    "basis": "2026-08-01",
+    "first": null,
+    "first_any": null
    }
   },
   "xingyi888.com": {
@@ -6777,6 +6857,12 @@
     "first": "2026-08-13",
     "first_any": "2026-08-13",
     "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-11-29",
+    "basis": "2026-08-13",
+    "first": null,
+    "first_any": null
    }
   },
   "yes.vg": {
@@ -6846,8 +6932,10 @@
     "source": "ctlogs.dev"
    },
    "wayback": {
-    "checked": "2026-11-28",
-    "error": "<urlopen error [Errno 111] Connection refused>"
+    "checked": "2026-11-29",
+    "basis": "2002-09-13",
+    "first": "2002-11-24",
+    "first_any": "2002-11-24"
    }
   },
   "ykh.ai": {
@@ -7086,6 +7174,12 @@
     "first": "2026-11-18",
     "first_any": "2026-11-18",
     "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-11-29",
+    "basis": "2026-11-17",
+    "first": "2026-11-18",
+    "first_any": "2026-11-18"
    }
   },
   "yzzt.top": {
@@ -7224,6 +7318,12 @@
     "first": "2026-10-25",
     "first_any": "2026-10-25",
     "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-11-29",
+    "basis": "2026-10-25",
+    "first": null,
+    "first_any": null
    }
   },
   "zicc.cc": {
@@ -7265,6 +7365,12 @@
     "first": "2026-06-21",
     "first_any": "2026-06-21",
     "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-11-29",
+    "basis": "2026-06-21",
+    "first": null,
+    "first_any": null
    }
   }
  }
