@@ -313,6 +313,30 @@
     "source": "ctlogs.dev"
    }
   },
+  "98742xx.online": {
+   "first_seen": "2026-12-02",
+   "rdap": {
+    "checked": "2026-12-02",
+    "registered": "2026-07-09",
+    "expires": "2027-07-09",
+    "status": [
+     "client transfer prohibited"
+    ]
+   },
+   "cert": {
+    "checked": "2026-12-02",
+    "basis": "2026-07-09",
+    "first": "2026-07-09",
+    "first_any": "2026-07-09",
+    "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-12-02",
+    "basis": "2026-07-09",
+    "first": null,
+    "first_any": null
+   }
+  },
   "a6api.com": {
    "first_seen": "2026-10-01",
    "veridrop_report": "2026-06-22",
@@ -614,6 +638,30 @@
     "first": "2026-04-27",
     "first_any": "2026-04-27",
     "source": "ctlogs.dev"
+   }
+  },
+  "aimoniker.top": {
+   "first_seen": "2026-12-02",
+   "rdap": {
+    "checked": "2026-12-02",
+    "registered": "2026-04-02",
+    "expires": "2027-04-02",
+    "status": [
+     "active"
+    ]
+   },
+   "cert": {
+    "checked": "2026-12-02",
+    "basis": "2026-04-02",
+    "first": "2026-06-30",
+    "first_any": "2026-06-30",
+    "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-12-02",
+    "basis": "2026-04-02",
+    "first": "2026-11-21",
+    "first_any": "2026-11-21"
    }
   },
   "aipaibox.com": {
@@ -2104,7 +2152,7 @@
    "first_seen": "2026-10-03",
    "veridrop_report": "2026-08-28",
    "rdap": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-02",
     "registered": "2025-12-31",
     "expires": "2026-12-31",
     "status": [
@@ -2605,6 +2653,30 @@
     "first": "2026-04-08",
     "first_any": "2026-04-08",
     "source": "ctlogs.dev"
+   }
+  },
+  "fastaitoken.com": {
+   "first_seen": "2026-12-02",
+   "rdap": {
+    "checked": "2026-12-02",
+    "registered": "2026-06-24",
+    "expires": "2027-06-24",
+    "status": [
+     "client transfer prohibited"
+    ]
+   },
+   "cert": {
+    "checked": "2026-12-02",
+    "basis": "2026-06-24",
+    "first": "2026-06-24",
+    "first_any": "2026-06-24",
+    "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-12-02",
+    "basis": "2026-06-24",
+    "first": "2026-07-13",
+    "first_any": "2026-07-13"
    }
   },
   "feiniu-ai.top": {
@@ -3138,7 +3210,7 @@
    "helpaio_listed": "2026-01-29",
    "veridrop_report": "2026-06-09",
    "rdap": {
-    "checked": "2026-12-01",
+    "checked": "2026-12-02",
     "registered": "2025-12-29",
     "expires": "2026-12-29",
     "status": [
@@ -6009,6 +6081,30 @@
     "first_any": "2026-05-04"
    }
   },
+  "sudeng.cc": {
+   "first_seen": "2026-12-02",
+   "rdap": {
+    "checked": "2026-12-02",
+    "registered": "2026-10-04",
+    "expires": "2027-10-04",
+    "status": [
+     "client transfer prohibited"
+    ]
+   },
+   "cert": {
+    "checked": "2026-12-02",
+    "basis": "2026-10-04",
+    "first": "2026-10-04",
+    "first_any": "2026-10-04",
+    "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-12-02",
+    "basis": "2026-10-04",
+    "first": "2026-10-04",
+    "first_any": "2026-10-04"
+   }
+  },
   "sudocode.chat": {
    "first_seen": "2026-10-01",
    "relaypick_online": "2026-05-01",
@@ -7199,6 +7295,30 @@
     "first_any": null
    }
   },
+  "yundu-ai.top": {
+   "first_seen": "2026-12-02",
+   "rdap": {
+    "checked": "2026-12-02",
+    "registered": "2026-08-12",
+    "expires": "2027-08-12",
+    "status": [
+     "client transfer prohibited"
+    ]
+   },
+   "cert": {
+    "checked": "2026-12-02",
+    "basis": "2026-08-12",
+    "first": "2026-08-12",
+    "first_any": "2026-08-12",
+    "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-12-02",
+    "basis": "2026-08-12",
+    "first": null,
+    "first_any": null
+   }
+  },
   "yunjingapi.top": {
    "first_seen": "2026-11-21",
    "rdap": {
@@ -7269,6 +7389,30 @@
     "basis": "2026-11-08",
     "first": "2026-11-08",
     "first_any": "2026-11-08"
+   }
+  },
+  "yuntuflow.com": {
+   "first_seen": "2026-12-02",
+   "rdap": {
+    "checked": "2026-12-02",
+    "registered": "2026-11-22",
+    "expires": "2027-11-22",
+    "status": [
+     "client transfer prohibited"
+    ]
+   },
+   "cert": {
+    "checked": "2026-12-02",
+    "basis": "2026-11-22",
+    "first": "2026-11-22",
+    "first_any": "2026-11-22",
+    "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-12-02",
+    "basis": "2026-11-22",
+    "first": null,
+    "first_any": null
    }
   },
   "yunwu.ai": {
@@ -7562,6 +7706,30 @@
     "basis": "2026-06-21",
     "first": null,
     "first_any": null
+   }
+  },
+  "zynk.top": {
+   "first_seen": "2026-12-02",
+   "rdap": {
+    "checked": "2026-12-02",
+    "registered": "2026-10-25",
+    "expires": "2027-10-25",
+    "status": [
+     "client transfer prohibited"
+    ]
+   },
+   "cert": {
+    "checked": "2026-12-02",
+    "basis": "2026-10-25",
+    "first": "2026-10-25",
+    "first_any": "2026-10-25",
+    "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-12-02",
+    "basis": "2026-10-25",
+    "first": "2026-10-25",
+    "first_any": "2026-10-25"
    }
   }
  }
