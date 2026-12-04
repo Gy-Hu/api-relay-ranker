@@ -192,6 +192,54 @@
     "first_any": null
    }
   },
+  "555aiapi.com": {
+   "first_seen": "2026-12-04",
+   "rdap": {
+    "checked": "2026-12-04",
+    "registered": "2026-12-01",
+    "expires": "2027-12-01",
+    "status": [
+     "client transfer prohibited"
+    ]
+   },
+   "cert": {
+    "checked": "2026-12-04",
+    "basis": "2026-12-01",
+    "first": "2026-12-01",
+    "first_any": "2026-12-01",
+    "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-12-04",
+    "basis": "2026-12-01",
+    "first": "2026-12-02",
+    "first_any": "2026-12-02"
+   }
+  },
+  "555codex.xyz": {
+   "first_seen": "2026-12-04",
+   "rdap": {
+    "checked": "2026-12-04",
+    "registered": "2026-08-25",
+    "expires": "2027-08-25",
+    "status": [
+     "client transfer prohibited"
+    ]
+   },
+   "cert": {
+    "checked": "2026-12-04",
+    "basis": "2026-08-25",
+    "first": "2026-08-25",
+    "first_any": "2026-08-25",
+    "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-12-04",
+    "basis": "2026-08-25",
+    "first": null,
+    "first_any": null
+   }
+  },
   "78code.cc": {
    "first_seen": "2026-10-01",
    "helpaio_listed": "2026-05-04",
@@ -2152,7 +2200,7 @@
    "first_seen": "2026-10-03",
    "veridrop_report": "2026-08-28",
    "rdap": {
-    "checked": "2026-12-02",
+    "checked": "2026-12-04",
     "registered": "2025-12-31",
     "expires": "2026-12-31",
     "status": [
@@ -2800,6 +2848,30 @@
     "first_any": "2026-09-18"
    }
   },
+  "flystarai.com": {
+   "first_seen": "2026-12-04",
+   "rdap": {
+    "checked": "2026-12-04",
+    "registered": "2026-09-15",
+    "expires": "2027-09-15",
+    "status": [
+     "active"
+    ]
+   },
+   "cert": {
+    "checked": "2026-12-04",
+    "basis": "2026-09-15",
+    "first": "2026-09-24",
+    "first_any": "2026-09-24",
+    "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-12-04",
+    "basis": "2026-09-15",
+    "first": null,
+    "first_any": null
+   }
+  },
   "foxrouter.org": {
    "first_seen": "2026-11-21",
    "rdap": {
@@ -3210,7 +3282,7 @@
    "helpaio_listed": "2026-01-29",
    "veridrop_report": "2026-06-09",
    "rdap": {
-    "checked": "2026-12-02",
+    "checked": "2026-12-04",
     "registered": "2025-12-29",
     "expires": "2026-12-29",
     "status": [
@@ -4164,6 +4236,30 @@
     "basis": null,
     "first": null,
     "first_any": null
+   }
+  },
+  "miaoniuai.com": {
+   "first_seen": "2026-12-04",
+   "rdap": {
+    "checked": "2026-12-04",
+    "registered": "2026-10-11",
+    "expires": "2027-10-11",
+    "status": [
+     "active"
+    ]
+   },
+   "cert": {
+    "checked": "2026-12-04",
+    "basis": "2026-10-11",
+    "first": "2026-10-11",
+    "first_any": "2026-10-11",
+    "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-12-04",
+    "basis": "2026-10-11",
+    "first": "2026-10-11",
+    "first_any": "2026-10-11"
    }
   },
   "micuapi.ai": {
@@ -5960,6 +6056,31 @@
     "source": "ctlogs.dev"
    }
   },
+  "sprelaytoken.com": {
+   "first_seen": "2026-12-04",
+   "rdap": {
+    "checked": "2026-12-04",
+    "registered": "2026-08-02",
+    "expires": "2028-08-02",
+    "status": [
+     "client delete prohibited",
+     "client transfer prohibited"
+    ]
+   },
+   "cert": {
+    "checked": "2026-12-04",
+    "basis": "2026-08-02",
+    "first": "2026-08-02",
+    "first_any": "2026-08-02",
+    "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-12-04",
+    "basis": "2026-08-02",
+    "first": "2026-10-06",
+    "first_any": "2026-10-06"
+   }
+  },
   "sssaicode.com": {
    "first_seen": "2026-10-01",
    "helpaio_listed": "2026-02-25",
@@ -6696,6 +6817,30 @@
     "basis": "2026-04-18",
     "first": null,
     "first_any": "2023-01-26"
+   }
+  },
+  "worink.com": {
+   "first_seen": "2026-12-04",
+   "rdap": {
+    "checked": "2026-12-04",
+    "registered": "2026-07-12",
+    "expires": "2027-07-12",
+    "status": [
+     "active"
+    ]
+   },
+   "cert": {
+    "checked": "2026-12-04",
+    "basis": "2026-07-12",
+    "first": "2026-07-12",
+    "first_any": "2026-07-12",
+    "source": "ctlogs.dev"
+   },
+   "wayback": {
+    "checked": "2026-12-04",
+    "basis": "2026-07-12",
+    "first": null,
+    "first_any": "2017-05-16"
    }
   },
   "wukong.support": {
